@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pytesseract
+opencv-python-headless
+numpy<2.0.0
+google-generativeai
+python-dotenv
+Pillow
